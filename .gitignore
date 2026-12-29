@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+# Tooling
+.agents/
+.claude/
+
+# Note: data/ is intentionally NOT ignored. Streamlit Community Cloud runs
+# app.py but not prepare_data.py, so the generated files must be committed
+# for the deployed app to start. Everything in data/ is reproducible by
+# running `python prepare_data.py`.

@@ -1,0 +1,122 @@
+{
+  "metrics": {
+    "baseline": {
+      "mae": 3.4724448897795592,
+      "rmse": 8.728695793789646,
+      "r2": 0.9344219173654377
+    },
+    "linear": {
+      "mae": 3.4687511280604753,
+      "rmse": 8.476378313381002,
+      "r2": 0.938158407891259
+    },
+    "random_forest": {
+      "mae": 3.2779021316824144,
+      "rmse": 8.966793070805986,
+      "r2": 0.9307955066241441
+    }
+  },
+  "cross_validation": {
+    "linear": {
+      "mae_mean": 3.486688122738891,
+      "mae_std": 0.08978615483289099,
+      "r2_mean": 0.9317408630055942,
+      "r2_std": 0.00960997891992946
+    },
+    "random_forest": {
+      "mae_mean": 3.2938668141417935,
+      "mae_std": 0.1565379092570775,
+      "r2_mean": 0.9163415786552637,
+      "r2_std": 0.013849706837343788
+    }
+  },
+  "tuning": [
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 1,
+      "val_mae": 3.5264519221635253,
+      "val_rmse": 12.046016388586818,
+      "val_r2": 0.8892454920471304
+    },
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 5,
+      "val_mae": 3.5306638743491043,
+      "val_rmse": 13.769270349071393,
+      "val_r2": 0.8552907253214864
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "val_mae": 3.5309725794858084,
+      "val_rmse": 11.096861510123649,
+      "val_r2": 0.9060114727092649
+    },
+    {
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "val_mae": 3.5499736111391376,
+      "val_rmse": 12.547134036688854,
+      "val_r2": 0.8798389851869115
+    },
+    {
+      "max_depth": 15,
+      "min_samples_leaf": 2,
+      "val_mae": 3.5511043333707475,
+      "val_rmse": 13.147918259809973,
+      "val_r2": 0.8680563471074341
+    }
+  ],
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "min_samples_leaf": 1
+  },
+  "feature_importance": {
+    "Q4_2025": 0.8494640409789975,
+    "mean_3yr": 0.07619447682768907,
+    "Q4_2023": 0.01737637991869883,
+    "Q4_2022": 0.012254746961283359,
+    "std_3yr": 0.010883452753791472,
+    "Q4_2024": 0.010372839528994836,
+    "trend": 0.0068628991066422,
+    "yoy_2025": 0.00510419495731809,
+    "Crime_Category_Drug-related crime": 0.0027088015881310463,
+    "Crime_Category_Driving under the influence of alcohol or drugs": 0.0013831096405243512,
+    "Province_KwaZulu-Natal": 0.0011286387923128672,
+    "Crime_Category_Commercial crime": 0.0009161495520994281
+  },
+  "accuracy_by_station_size": [
+    {
+      "group": "Top 20 busiest",
+      "stations": 20,
+      "mean_error_pct": -2.944559995765009,
+      "mean_abs_error": 177.63510810810138
+    },
+    {
+      "group": "Top 100 busiest",
+      "stations": 100,
+      "mean_error_pct": -2.009709246773025,
+      "mean_abs_error": 91.4938466846314
+    },
+    {
+      "group": "All stations",
+      "stations": 1174,
+      "mean_error_pct": 15.915728595241497,
+      "mean_abs_error": 33.505555690250844
+    }
+  ],
+  "splits": {
+    "train": 23949,
+    "validation": 7983,
+    "test": 7984,
+    "features": 49
+  },
+  "dataset": {
+    "rows": 39916,
+    "stations": 1174,
+    "districts": 55,
+    "provinces": 9,
+    "offences": 34
+  }
+}
